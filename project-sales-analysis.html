@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce Revenue &amp; Churn Analysis | Kajuna William</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Case Study Page Specific Styles */
+    .case-hero {
+      max-width: 1000px;
+      margin: 40px auto 30px;
+      padding: 0 24px;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .back-link:hover {
+      text-decoration: underline;
+    }
+    .case-hero h1 {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: #111827;
+      margin: 10px 0 14px;
+      line-height: 1.2;
+    }
+    .case-lead {
+      font-size: 1.1rem;
+      color: #4b5563;
+      max-width: 760px;
+      line-height: 1.6;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 24px;
+    }
+    .kpi-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+    .kpi-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #6b7280;
+      margin-bottom: 6px;
+    }
+    .kpi-value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #111827;
+    }
+    .kpi-sub {
+      font-size: 0.82rem;
+      color: #059669;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+    .case-section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    .case-section h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 14px;
+    }
+    .case-section p, .case-section li {
+      color: #374151;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+    .dashboard-showcase {
+      background: #f9fafb;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 20px;
+      margin: 24px 0;
+    }
+    .dashboard-showcase img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      display: block;
+    }
+    .dashboard-caption {
+      font-size: 0.85rem;
+      color: #6b7280;
+      margin-top: 10px;
+      text-align: center;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      background: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+    }
+    .data-table th, .data-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+      font-size: 0.95rem;
+    }
+    .data-table th {
+      background: #f3f4f6;
+      font-weight: 700;
+      color: #111827;
+    }
+    .code-block {
+      background: #111827;
+      color: #f9fafb;
+      padding: 18px 20px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      margin: 16px 0;
+    }
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+    .insight-box {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-left: 4px solid #2563eb;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .insight-box h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar (Matches index.html) -->
+  <header class="navbar">
+    <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">KAJUNA WILLIAM<span>.</span></a></div>
+    <nav>
+      <a href="index.html#work">Projects</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact" class="btn-nav">Hire Me</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="case-hero">
+    <a href="index.html#work" class="back-link">&larr; Back to All Projects</a>
+    <div><span class="tag tag-data">DATA ANALYTICS &bull; PYTHON &bull; SQL &bull; EXCEL</span></div>
+    <h1>E-Commerce Revenue, Regional Performance &amp; Churn Analysis</h1>
+    <p class="case-lead">
+      Cleaned and queried 138,000+ relational e-commerce transactions to uncover regional revenue concentration, seasonal sales cycles, and the lifetime value gap between repeat and one-time customers.
+    </p>
+  </section>
+
+  <!-- Executive KPI Summary -->
+  <section class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Net Revenue</div>
+      <div class="kpi-value">$152.61M</div>
+      <div class="kpi-sub">Across 120,256 completed orders</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Net Profit</div>
+      <div class="kpi-value">$63.25M</div>
+      <div class="kpi-sub">41.4% overall profit margin</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Sales Region</div>
+      <div class="kpi-value">South</div>
+      <div class="kpi-sub">$48.06M revenue (31.5% share)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Repeat Buyer Rate</div>
+      <div class="kpi-value">98.8%</div>
+      <div class="kpi-sub">6.8x higher CLV than one-time buyers</div>
+    </div>
+  </section>
+
+  <!-- Executive Dashboard Preview -->
+  <section class="case-section">
+    <h2>Interactive Executive Dashboard (Excel)</h2>
+    <p>
+      To give stakeholders immediate visibility into monthly trends, regional performance, and customer lifetime value, I built an executive KPI dashboard in Microsoft Excel backed by SQL-aggregated summary tables.
+    </p>
+    <div class="dashboard-showcase">
+      <img src="sales-dashboard.png" alt="E-Commerce Revenue, Regional Performance and Retention Excel Dashboard" />
+      <p class="dashboard-caption">Executive Excel Dashboard tracking Monthly Revenue &amp; Profit (2021–2025), Regional Sales, and Customer Retention CLV.</p>
+    </div>
+  </section>
+
+  <!-- Regional Performance Breakdown -->
+  <section class="case-section">
+    <h2>Regional Performance Breakdown</h2>
+    <p>
+      Using SQL aggregations across the cleaned order dataset, I evaluated order volume, net sales, profit, and average order value (AOV) across all five operating regions:
+    </p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th>Completed Orders</th>
+          <th>Net Revenue</th>
+          <th>Net Profit</th>
+          <th>Avg. Order Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>South</strong></td>
+          <td>38,379</td>
+          <td>$48,058,073</td>
+          <td>$19,435,843</td>
+          <td>$1,252.20</td>
+        </tr>
+        <tr>
+          <td><strong>Central</strong></td>
+          <td>25,086</td>
+          <td>$31,819,607</td>
+          <td>$12,922,126</td>
+          <td>$1,268.42</td>
+        </tr>
+        <tr>
+          <td><strong>West</strong></td>
+          <td>22,836</td>
+          <td>$29,947,031</td>
+          <td>$12,936,880</td>
+          <td>$1,311.40</td>
+        </tr>
+        <tr>
+          <td><strong>East</strong></td>
+          <td>18,520</td>
+          <td>$23,391,718</td>
+          <td>$9,785,412</td>
+          <td>$1,263.05</td>
+        </tr>
+        <tr>
+          <td><strong>North</strong></td>
+          <td>15,435</td>
+          <td>$19,388,680</td>
+          <td>$8,166,389</td>
+          <td>$1,256.15</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Methodology & Code -->
+  <section class="case-section">
+    <h2>Methodology: Python Cleaning &amp; SQL Querying</h2>
+    <ul>
+      <li><strong>Data Cleaning (Python / Pandas):</strong> Removed duplicate order IDs, standardized date formats into monthly periods (2021–2025), and filtered out cancelled and returned orders so revenue and profit metrics reflect completed transactions.</li>
+      <li><strong>Relational Querying (SQL / SQLite):</strong> Wrote SQL <code>GROUP BY</code> and conditional <code>CASE WHEN</code> queries to segment customers into Retained Repeat Buyers vs. Churned One-Time Buyers.</li>
+    </ul>
+
+    <pre class="code-block">-- SQL Query: Customer Retention &amp; Lifetime Value Segmentation
+SELECT 
+    CASE 
+        WHEN is_repeat_customer = 1 OR customer_order_count &gt; 1 THEN 'Retained (Repeat Buyer)'
+        ELSE 'Churned (One-Time Buyer)'
+    END AS retention_status,
+    COUNT(DISTINCT customer_id) AS customer_count,
+    ROUND(SUM(net_sales), 2) AS total_revenue,
+    ROUND(AVG(customer_lifetime_value), 2) AS avg_clv
+FROM orders
+GROUP BY retention_status;</pre>
+  </section>
+
+  <!-- Key Findings & Business Recommendations -->
+  <section class="case-section">
+    <h2>Key Insights &amp; Strategic Recommendations</h2>
+    <div class="insight-grid">
+      <div class="insight-box">
+        <h3>1. Retain First-Time Buyers Early</h3>
+        <p>
+          Retained repeat buyers generate an average Customer Lifetime Value of <strong>$8,975.63</strong> compared to <strong>$1,315.22</strong> for one-time buyers (<strong>6.8x higher</strong>). Launching a 30-day post-purchase onboarding email sequence with a second-order incentive directly protects long-term revenue.
+        </p>
+      </div>
+      <div class="insight-box">
+        <h3>2. Scale High-AOV Campaigns in the West</h3>
+        <p>

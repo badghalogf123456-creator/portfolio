@@ -1,0 +1,631 @@
+:root {
+  --bg: #E2E8F0;
+  --bg-alt: #D8E1EB;
+  --text: #0f172a;
+  --muted: #475569;
+  --primary: #2563eb;
+  --accent: #0d9488;
+  --border: #94a3b8;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 8%;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--text);
+}
+
+/* Hero */
+.hero {
+  padding: 5rem 8%;
+  max-width: 900px;
+}
+
+.badge {
+  display: inline-block;
+  background: #E2E8F0;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.hero h1 {
+  font-size: 2.75rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn-primary, .btn-secondary, .btn-small {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  margin-right: 0.75rem;
+}
+
+.btn-secondary {
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.75rem 1.5rem;
+}
+
+.btn-small {
+  background: var(--text);
+  color: #fff !important;
+  padding: 0.45rem 1rem;
+}
+
+/* Sections */
+.section {
+  padding: 4.5rem 8%;
+}
+
+.bg-light {
+  background: var(--bg-alt);
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-desc {
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filter-btn.active {
+  background: var(--text);
+  color: #fff;
+  border-color: var(--text);
+}
+
+/* Project Grid */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.75rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+.card-img {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Replace these placeholders with <img> tags once your images are ready */
+.placeholder-design { background: linear-gradient(135deg, #2563eb, #3b82f6); }
+.placeholder-data { background: linear-gradient(135deg, #0f172a, #334155); }
+.placeholder-hybrid { background: linear-gradient(135deg, #0d9488, #14b8a6); }
+
+.card-body {
+  padding: 1.25rem;
+}
+
+.tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.tag-design { color: var(--primary); }
+.tag-data { color: #334155; }
+.tag-hybrid { color: var(--accent); }
+
+.card-body h3 {
+  margin: 0.4rem 0 0.6rem;
+  font-size: 1.2rem;
+}
+
+.card-body p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.tools {
+  font-size: 0.85rem !important;
+  color: var(--text) !important;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.skill-box {
+  background: #fff;
+  padding: 1.75rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.skill-box h3 {
+  margin-bottom: 1rem;
+}
+
+.skill-box ul {
+  padding-left: 1.2rem;
+  color: var(--muted);
+}
+
+.skill-box li {
+  margin-bottom: 0.5rem;
+}
+
+/* About & Footer */
+.about-text {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.footer {
+  background: var(--text);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 8%;
+}
+
+.footer p {
+  color: #cbd5e1;
+  margin: 0.75rem 0 1.75rem;
+}
+.btn-primary,
+.btn-secondary,
+.btn-small {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.2s ease;
+  will-change: transform;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-small:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+/* Smooth sensing transition for the whole document */
+a, button, .badge, .card, .project-card, h1, h2 {
+  display: inline-block;
+  transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+/* Keep block elements full-width where needed */
+h1, h2, .card, .project-card {
+  display: block;
+}
+/* Swiss Graph-Paper Background */
+.hero-grid {
+  background-color: #f8f8f8;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+  padding: 60px 8%;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.welcome-wrapper {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Massive Tight Red Typography */
+.welcome-title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: clamp(4.5rem, 12vw, 9.5rem);
+  font-weight: 800;
+  color: #c8102e; /* Bold crimson red */
+  line-height: 0.82; /* Tight vertical overlap */
+  letter-spacing: -0.05em; /* Tight horizontal tracking */
+  text-transform: lowercase;
+  margin: 0;
+}
+
+.welcome-title span {
+  display: block;
+}
+
+/* Staggered Indentation */
+.welcome-title .line-2 {
+  padding-left: 24%;
+}
+
+.welcome-title .line-3 {
+  padding-left: 22%;
+}
+
+/* Small Left Side Labels */
+.side-notes {
+  position: absolute;
+  top: 28%;
+  left: 2%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #c8102e;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  text-transform: lowercase;
+}
+
+.hero-buttons {
+  max-width: 1000px;
+  margin: 40px auto 0;
+  padding-left: 22%;
+  display: flex;
+  gap: 16px;
+}
+
+/* Keep it clean on mobile phones */
+@media (max-width: 768px) {
+  .side-notes {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 24px;
+  }
+  .welcome-title .line-2,
+  .welcome-title .line-3,
+  .hero-buttons {
+    padding-left: 0;
+  }
+}
+/* Small Left Side Labels */
+.side-notes {
+  position: absolute;
+  top: 40%;     /* Moved down from 28% so it clears the "w" in welcome */
+  left: 3%;     /* Aligned cleanly under the left edge of "welcome" */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #c8102e;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  text-transform: lowercase;
+}
+.project-mockup-link {
+  display: block;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f4f4f4;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.project-mockup-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Keeps all 12 logos visible without cropping */
+  padding: 12px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.project-mockup-link:hover img {
+  transform: scale(1.04);
+}
+/* Keep the navbar solid and above all scrolling content */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff; /* Solid background so text doesn't bleed through */
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Stop sections from scrolling too high under the sticky navbar */
+section {
+  scroll-margin-top: 90px;
+}
+.card-img.placeholder-design {
+  display: block;
+  width: 100%;
+  height: 200px;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f0efe9;
+}
+
+.card-img.placeholder-design img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Matches the height of your other card headers */
+.card-banner {
+  height: 200px; /* Adjust this pixel value to match your other two cards */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-radius: 12px 12px 0 0; /* Matches top rounded corners of the card */
+  overflow: hidden;
+}
+
+/* Adds your image behind the text with a dark tint so the text stays readable */
+.logo-showcase-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                    url("logo-showcase.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-tag {
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+/* Removes default browser underlines and purple link colors inside cards */
+.card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Styles the "View Case Study →" text cleanly */
+.view-more {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2563eb; /* Clean blue accent */
+}
+
+/* Adds a subtle underline ONLY on "View Case Study →" when hovering over the card */
+.card:hover .view-more {
+  text-decoration: underline;
+}
+/* Makes the Get In Touch button solid, high-contrast, and crisp */
+.btn-secondary {
+  background-color: #ffffff; /* Solid white fill so the grid doesn't show through */
+  color: #111827;            /* Solid dark charcoal text */
+  border: 2px solid #111827; /* Crisp dark border matching your "Hire Me" button */
+  font-weight: 700;          /* Bolder text so it stands out clearly */
+  opacity: 1;
+  transition: all 0.2s ease;
+}
+
+/* Nice hover effect when a visitor points at it */
+.btn-secondary:hover {
+  background-color: #111827;
+  color: #ffffff;
+}
+.sales-dashboard-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), 
+                    url("sales-dashboard.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Replaces the bright white page area pointed to by the arrows */
+body {
+  background-color: #0F172A; /* Deep slate navy — matches your blue card banner */
+}
+
+/* Matches the top header bar to the new dark background */
+.navbar {
+  background-color: #0F172A;
+  border-bottom: 1px solid #1E293B;
+}
+
+/* Makes the logo and nav links white so they stand out on the dark header */
+.logo,
+nav a {
+  color: #F8FAFC;
+}
+
+/* Keeps the "Hire Me" button visible on the dark navbar */
+.btn-nav {
+  background-color: #2563EB;
+  color: #FFFFFF;
+}
+/* Mid-tone slate gray — not pure white, and not dark */
+body {
+  background-color: #CBD5E1;
+}
+
+.navbar {
+  background-color: #CBD5E1;
+  border-bottom: 1px solid #94A3B8;
+}
+
+/* Dark text so it reads clearly on #CBD5E1 */
+.logo,
+nav a {
+  color: #111827;
+}
+/* Replaces the bright white background inside the hero grid section */
+.hero {
+  background-color: #E2E8F0;
+}
+
+/* Replaces the bright white background on your project cards */
+.card {
+  background-color: #E2E8F0;
+  border: 1px solid #94A3B8; /* Subtle slate border so cards still stand out cleanly */
+}
+
+/* Matches your "Get In Touch" button fill to the new hero tone */
+.btn-secondary {
+  background-color: #E2E8F0;
+  color: #111827;
+  border: 2px solid #111827;
+}
+.impact-report-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), 
+                    url("impact-report-preview.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.marketing-campaign-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), 
+                    url("marketing-campaign-preview.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+body {
+  margin: 0; /* Ensures no white/grey gap around the browser edges */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.footer {
+  width: 100%;
+  max-width: none;
+  margin: 60px 0 0 0;
+  border-radius: 0;
+  padding: 80px 20px;
+  background-color: #0b132b; /* Keep your existing dark background color */
+  color: #ffffff;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.section {
+  padding: 4.5rem 0; /* Top and bottom padding only, 0 on left & right */
+}
+/* 1. Gives all your sections (Projects, Core Capabilities, About) neat 8% side spacing */
+.section {
+  padding: 4.5rem 8%;
+}
+
+/* 2. Puts 3 filter tabs on the top row and wraps the 4th tab below */
+.filter-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+/* 3. Makes your dark navy footer stretch edge-to-edge */
+.footer {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+  padding: 5rem 8%;
+  background-color: #0b132b;
+  color: #ffffff;
+  text-align: center;
+  box-sizing: border-box;
+}
+/* Background color still touches both screen edges, while content gets 8% inner padding */
+.section {
+  padding: 4.5rem 8%;
+}
+
+.bg-light {
+  background-color: var(--bg-alt);
+}
+
+
+
+
+
